@@ -1,0 +1,20 @@
+{
+  "name": "my-first-server",
+  "version": "1.0.0",
+  "description": "simple nodejs server",
+  "homepage": "https://github.com/jdboachie-at/my-first-server#readme",
+  "bugs": {
+    "url": "https://github.com/jdboachie-at/my-first-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jdboachie-at/my-first-server.git"
+  },
+  "license": "MIT",
+  "author": "jude.boachie@amalitech.com",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
